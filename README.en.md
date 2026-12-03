@@ -25,7 +25,9 @@ ML-Lab
     ├── 04.PPO                 # PPO-Clip + GAE
     ├── 05.GRPO                # Group Relative Policy Optimization
     ├── 06.RLHF                # Reward model + PPO
-    └── 07.DPO                 # Direct Preference Optimization
+    ├── 07.DPO                 # Direct Preference Optimization
+    ├── 08.SAC                 # Soft Actor-Critic
+    └── 09.DDPG                # Deep Deterministic Policy Gradient
 ```
 
 <br>
@@ -54,7 +56,9 @@ python main.py
 
 Set `ENV_ID` in PPO's `main.py` to select the environment. Edit that environment's settings in `run/configs.json`.
 
-For GRPO, RLHF, and DPO, run `python main.py` from the corresponding experiment directory.
+For GRPO, RLHF, DPO, SAC, and DDPG, run `python main.py` from the corresponding experiment directory.
+
+SAC and DDPG default to `Pendulum-v1`. From either algorithm directory, run `python main.py MountainCarContinuous-v0` or `python main.py InvertedPendulum-v5` to select a different task.
 
 <br>
 
@@ -100,6 +104,8 @@ For GRPO, RLHF, and DPO, run `python main.py` from the corresponding experiment 
 | [05.GRPO](Reinforcement-learning/05.GRPO/docs/README.en.md) | Group Relative Policy Optimization | Four-action task with group rewards |
 | [06.RLHF](Reinforcement-learning/06.RLHF/docs/README.en.md) | Reinforcement Learning from Human Feedback | Four-action task with synthetic preferences and a reward model |
 | [07.DPO](Reinforcement-learning/07.DPO/docs/README.en.md) | Direct Preference Optimization | Four-action task with fixed preference pairs |
+| [08.SAC](Reinforcement-learning/08.SAC/docs/README.en.md) | Soft Actor-Critic | Pendulum-v1, MountainCarContinuous-v0, InvertedPendulum-v5 |
+| [09.DDPG](Reinforcement-learning/09.DDPG/docs/README.en.md) | Deep Deterministic Policy Gradient | Pendulum-v1, MountainCarContinuous-v0, InvertedPendulum-v5 |
 
 **01.Q-learning** (Watkins & Dayan, 1992 [Q-learning](https://www.gatsby.ucl.ac.uk/~dayan/papers/cjch.pdf))
 
@@ -114,6 +120,10 @@ For GRPO, RLHF, and DPO, run `python main.py` from the corresponding experiment 
 **06.RLHF** (Ouyang et al., 2022 [InstructGPT](https://arxiv.org/abs/2203.02155))
 
 **07.DPO** (Rafailov et al., 2023 [DPO](https://arxiv.org/abs/2305.18290))
+
+**08.SAC** (Haarnoja et al., 2018 [Soft Actor-Critic](https://proceedings.mlr.press/v80/haarnoja18b.html))
+
+**09.DDPG** (Lillicrap et al., 2016 [Continuous Control](https://arxiv.org/abs/1509.02971))
 
 See `docs/README.en.md` in each experiment directory for the algorithm and results.
 

@@ -25,7 +25,9 @@ ML-Lab
     ├── 04.PPO                 # PPO-Clip + GAE
     ├── 05.GRPO                # 组相对策略优化
     ├── 06.RLHF                # 奖励模型 + PPO
-    └── 07.DPO                 # 直接偏好优化
+    ├── 07.DPO                 # 直接偏好优化
+    ├── 08.SAC                 # 软演员-评论家
+    └── 09.DDPG                # 深度确定性策略梯度
 ```
 
 <br>
@@ -54,7 +56,9 @@ python main.py
 
 在 PPO 的 `main.py` 中用 `ENV_ID` 选择环境，参数在 `run/configs.json` 的对应条目中设置。
 
-GRPO、RLHF 和 DPO 在各自的实验目录中运行 `python main.py`。
+GRPO、RLHF、DPO、SAC 和 DDPG 在各自的实验目录中运行 `python main.py`。
+
+SAC 和 DDPG 默认运行 `Pendulum-v1`。在对应算法目录运行 `python main.py MountainCarContinuous-v0` 或 `python main.py InvertedPendulum-v5` 可以切换任务。
 
 <br>
 
@@ -100,6 +104,8 @@ GRPO、RLHF 和 DPO 在各自的实验目录中运行 `python main.py`。
 | [05.GRPO](Reinforcement-learning/05.GRPO/docs/README.md) | 组相对策略优化 | 四动作任务，使用组内奖励 |
 | [06.RLHF](Reinforcement-learning/06.RLHF/docs/README.md) | 基于人类反馈的强化学习 | 四动作任务，合成偏好与奖励模型 |
 | [07.DPO](Reinforcement-learning/07.DPO/docs/README.md) | 直接偏好优化 | 四动作任务，固定偏好对 |
+| [08.SAC](Reinforcement-learning/08.SAC/docs/README.md) | 软演员-评论家 | Pendulum-v1、MountainCarContinuous-v0、InvertedPendulum-v5 |
+| [09.DDPG](Reinforcement-learning/09.DDPG/docs/README.md) | 深度确定性策略梯度 | Pendulum-v1、MountainCarContinuous-v0、InvertedPendulum-v5 |
 
 **01.Q-learning** (Watkins & Dayan, 1992 [Q-learning](https://www.gatsby.ucl.ac.uk/~dayan/papers/cjch.pdf))
 
@@ -114,6 +120,10 @@ GRPO、RLHF 和 DPO 在各自的实验目录中运行 `python main.py`。
 **06.RLHF** (Ouyang et al., 2022 [InstructGPT](https://arxiv.org/abs/2203.02155))
 
 **07.DPO** (Rafailov et al., 2023 [DPO](https://arxiv.org/abs/2305.18290))
+
+**08.SAC** (Haarnoja et al., 2018 [Soft Actor-Critic](https://proceedings.mlr.press/v80/haarnoja18b.html))
+
+**09.DDPG** (Lillicrap et al., 2016 [Continuous Control](https://arxiv.org/abs/1509.02971))
 
 实验原理和结果见各实验目录中的 `docs/README.md`。
 

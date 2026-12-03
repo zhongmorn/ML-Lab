@@ -1,0 +1,24 @@
+{
+  "env_id": "Pendulum-v1",
+  "train_episodes": 100,
+  "seed": 42,
+  "learning_rate": 0.003,
+  "gamma": 0.99,
+  "tau": 0.005,
+  "hidden_size": 128,
+  "batch_size": 128,
+  "warmup_episodes": 5,
+  "eval_episodes": 30,
+  "eval_seed": 30000,
+  "alpha": 0.2,
+  "environments": {
+    "Pendulum-v1": {},
+    "MountainCarContinuous-v0": {
+      "warmup_episodes": 10,
+      "warmup_action_repeat": 40
+    },
+    "InvertedPendulum-v5": {
+      "train_episodes": 200
+    }
+  }
+}
