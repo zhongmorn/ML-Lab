@@ -1,0 +1,203 @@
+{
+  "config": {
+    "seed": 42,
+    "epochs": 12,
+    "batch_size": 128,
+    "learning_rate": 0.002,
+    "train_scenes": 6400,
+    "validation_scenes": 800,
+    "test_scenes_per_group": 1500
+  },
+  "different_only": {
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 1.1657971084117889,
+        "relation_pct": 100.0,
+        "exact_pct": 11.75
+      },
+      {
+        "epoch": 2,
+        "loss": 0.3835104501247406,
+        "relation_pct": 100.0,
+        "exact_pct": 36.875
+      },
+      {
+        "epoch": 3,
+        "loss": 0.23461357533931732,
+        "relation_pct": 100.0,
+        "exact_pct": 51.75
+      },
+      {
+        "epoch": 4,
+        "loss": 0.1578983807563782,
+        "relation_pct": 100.0,
+        "exact_pct": 64.25
+      },
+      {
+        "epoch": 5,
+        "loss": 0.10843015924096107,
+        "relation_pct": 100.0,
+        "exact_pct": 79.5
+      },
+      {
+        "epoch": 6,
+        "loss": 0.07360588364303113,
+        "relation_pct": 100.0,
+        "exact_pct": 89.0
+      },
+      {
+        "epoch": 7,
+        "loss": 0.035994199514389036,
+        "relation_pct": 100.0,
+        "exact_pct": 95.375
+      },
+      {
+        "epoch": 8,
+        "loss": 0.01277686569839716,
+        "relation_pct": 100.0,
+        "exact_pct": 98.875
+      },
+      {
+        "epoch": 9,
+        "loss": 0.004684473485685885,
+        "relation_pct": 100.0,
+        "exact_pct": 99.5
+      },
+      {
+        "epoch": 10,
+        "loss": 0.004245162112638355,
+        "relation_pct": 100.0,
+        "exact_pct": 100.0
+      },
+      {
+        "epoch": 11,
+        "loss": 0.0026961299241520464,
+        "relation_pct": 100.0,
+        "exact_pct": 100.0
+      },
+      {
+        "epoch": 12,
+        "loss": 0.0016687177098356188,
+        "relation_pct": 100.0,
+        "exact_pct": 100.0
+      }
+    ],
+    "different": {
+      "relation_pct": 100.0,
+      "exact_pct": 100.0
+    },
+    "same": {
+      "relation_pct": 100.0,
+      "exact_pct": 99.6
+    },
+    "predictions": [
+      "red circle left of red circle",
+      "green square above green circle",
+      "blue square above green square",
+      "yellow triangle left of red circle"
+    ]
+  },
+  "all_colors": {
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 1.1636838686466218,
+        "relation_pct": 100.0,
+        "exact_pct": 11.0
+      },
+      {
+        "epoch": 2,
+        "loss": 0.3606294077634811,
+        "relation_pct": 100.0,
+        "exact_pct": 37.875
+      },
+      {
+        "epoch": 3,
+        "loss": 0.2115965759754181,
+        "relation_pct": 100.0,
+        "exact_pct": 55.75
+      },
+      {
+        "epoch": 4,
+        "loss": 0.13673905298113823,
+        "relation_pct": 100.0,
+        "exact_pct": 71.75
+      },
+      {
+        "epoch": 5,
+        "loss": 0.08969010092318058,
+        "relation_pct": 100.0,
+        "exact_pct": 85.75
+      },
+      {
+        "epoch": 6,
+        "loss": 0.04012706046923995,
+        "relation_pct": 100.0,
+        "exact_pct": 98.875
+      },
+      {
+        "epoch": 7,
+        "loss": 0.010963662471622228,
+        "relation_pct": 100.0,
+        "exact_pct": 99.5
+      },
+      {
+        "epoch": 8,
+        "loss": 0.006045515756122768,
+        "relation_pct": 100.0,
+        "exact_pct": 100.0
+      },
+      {
+        "epoch": 9,
+        "loss": 0.004160374226048588,
+        "relation_pct": 100.0,
+        "exact_pct": 100.0
+      },
+      {
+        "epoch": 10,
+        "loss": 0.0021156884217634797,
+        "relation_pct": 100.0,
+        "exact_pct": 100.0
+      },
+      {
+        "epoch": 11,
+        "loss": 0.001374692120589316,
+        "relation_pct": 100.0,
+        "exact_pct": 100.0
+      },
+      {
+        "epoch": 12,
+        "loss": 0.0010982801683712751,
+        "relation_pct": 100.0,
+        "exact_pct": 100.0
+      }
+    ],
+    "different": {
+      "relation_pct": 100.0,
+      "exact_pct": 100.0
+    },
+    "same": {
+      "relation_pct": 100.0,
+      "exact_pct": 100.0
+    },
+    "predictions": [
+      "red circle left of red square",
+      "green square above green circle",
+      "blue square above blue square",
+      "yellow triangle left of yellow circle"
+    ]
+  },
+  "example_ids": [
+    1033,
+    7,
+    19,
+    611
+  ],
+  "targets": [
+    "red circle left of red square",
+    "green square above green circle",
+    "blue square above blue square",
+    "yellow triangle left of yellow circle"
+  ]
+}

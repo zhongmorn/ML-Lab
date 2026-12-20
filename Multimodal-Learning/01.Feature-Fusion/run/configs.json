@@ -1,0 +1,8 @@
+{
+  "split_seed": 42,
+  "seeds": [42, 43, 44],
+  "epochs": 10,
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "pixel_threshold": 0.2
+}

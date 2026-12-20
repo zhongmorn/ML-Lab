@@ -1,0 +1,10 @@
+{
+  "batch_size": 8,
+  "num_heads": 4,
+  "head_dim": 64,
+  "lengths": [64, 256, 1024],
+  "warmup_steps": 10,
+  "timed_steps": 40,
+  "repeats": 8,
+  "seed": 42
+}

@@ -1,0 +1,12 @@
+{
+  "width": 256,
+  "num_heads": 4,
+  "layers": 4,
+  "batch_size": 128,
+  "micro_batches": [32, 16],
+  "learning_rate": 0.001,
+  "warmup_steps": 6,
+  "timed_steps": 32,
+  "repeats": 6,
+  "seed": 42
+}

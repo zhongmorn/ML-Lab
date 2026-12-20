@@ -1,0 +1,122 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "gpus": 1,
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "settings": {
+    "model": {
+      "width": 48,
+      "num_heads": 1,
+      "max_length": 64
+    },
+    "steps": 1200,
+    "global_batch": 32,
+    "seed": 42,
+    "learning_rate": 0.003,
+    "repeats": 3,
+    "block_steps": 100
+  },
+  "local_batch": 32,
+  "windows": 2048,
+  "vocab_size": 324,
+  "runs": [
+    {
+      "initial_loss": 5.9160685539245605,
+      "final_loss": 0.27051591873168945,
+      "timed_tokens": 1672173,
+      "seconds": 5.757197500090115,
+      "ms_per_step": 5.233815909172832,
+      "tokens_per_second": 290449.1291073176,
+      "peak_mib": 38.41015625
+    },
+    {
+      "initial_loss": 5.9160685539245605,
+      "final_loss": 0.27051591873168945,
+      "timed_tokens": 1672173,
+      "seconds": 5.778590600122698,
+      "ms_per_step": 5.253264181929725,
+      "tokens_per_second": 289373.8483505813,
+      "peak_mib": 38.41015625
+    },
+    {
+      "initial_loss": 5.9160685539245605,
+      "final_loss": 0.27051591873168945,
+      "timed_tokens": 1672173,
+      "seconds": 5.65955580008449,
+      "ms_per_step": 5.1450507273495365,
+      "tokens_per_second": 295460.1136674077,
+      "peak_mib": 38.41015625
+    }
+  ],
+  "median": {
+    "initial_loss": 5.9160685539245605,
+    "final_loss": 0.27051591873168945,
+    "timed_tokens": 1672173,
+    "seconds": 5.757197500090115,
+    "ms_per_step": 5.233815909172832,
+    "tokens_per_second": 290449.1291073176,
+    "peak_mib": 38.41015625,
+    "blocks": [
+      {
+        "step": 100,
+        "loss": 2.551805460368506,
+        "tokens_per_second": 246934.79501337957
+      },
+      {
+        "step": 200,
+        "loss": 0.828478995417689,
+        "tokens_per_second": 272275.9676499143
+      },
+      {
+        "step": 300,
+        "loss": 0.5441583181316466,
+        "tokens_per_second": 321352.2456031669
+      },
+      {
+        "step": 400,
+        "loss": 0.430668390261003,
+        "tokens_per_second": 277032.4003783606
+      },
+      {
+        "step": 500,
+        "loss": 0.3668669886274033,
+        "tokens_per_second": 304249.87409151584
+      },
+      {
+        "step": 600,
+        "loss": 0.340489565291836,
+        "tokens_per_second": 276271.078191109
+      },
+      {
+        "step": 700,
+        "loss": 0.3190260630649137,
+        "tokens_per_second": 293903.0263709435
+      },
+      {
+        "step": 800,
+        "loss": 0.3044189674781905,
+        "tokens_per_second": 302382.0659573343
+      },
+      {
+        "step": 900,
+        "loss": 0.29368865825033463,
+        "tokens_per_second": 309662.85368711513
+      },
+      {
+        "step": 1000,
+        "loss": 0.2845688007197769,
+        "tokens_per_second": 248598.0688139099
+      },
+      {
+        "step": 1100,
+        "loss": 0.2818935551929969,
+        "tokens_per_second": 302495.8149406328
+      },
+      {
+        "step": 1200,
+        "loss": 0.27817997388226623,
+        "tokens_per_second": 302622.4732871856
+      }
+    ]
+  }
+}

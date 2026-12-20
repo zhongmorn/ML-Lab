@@ -1,0 +1,6 @@
+{
+  "batch_sizes": [1, 128],
+  "new_tokens": 32,
+  "generations_per_trial": 6,
+  "repeats": 8
+}

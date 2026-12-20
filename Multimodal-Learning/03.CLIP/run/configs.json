@@ -1,0 +1,17 @@
+{
+  "experiments": [
+    "baseline", "dropout_image", "dropout_text", "dropout_both",
+    "centered", "resnet50", "minilm", "resnet50_minilm",
+    "clip_frozen", "clip_tuned"
+  ],
+  "seeds": [42, 43, 44],
+  "epochs": 30,
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "temperature": 0.07,
+  "dropout": 0.3,
+  "clip_learning_rates": [0.00003, 0.0001, 0.0003],
+  "clip_temperatures": [0.01, 0.02, 0.04],
+  "correction_temperatures": [0.005, 0.01, 0.02, 0.04],
+  "correction_weights": [0.25, 0.5, 0.75, 1.0]
+}
